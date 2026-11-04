@@ -144,8 +144,8 @@ map ]w /[a-zA-Zа-яА-Я0-9]+<CR>
 map [w ?[a-zA-Zа-яА-Я0-9]+<CR>
 
 "Next/previous heading
-map <A-j> /^#<CR>
-map <A-k> ?^#<CR>
+map <A-f> /^#<CR>
+map <A-r> ?^#<CR>
 map ]h /^#<CR>
 map [h ?^#<CR>
 map <A-Down> /^#<CR>
@@ -265,4 +265,10 @@ noremap <A-n> {
 noremap } }}{j
 noremap { {{j
 
+noremap j k
+noremap k j
 
+noremap K J
+"unmap J
+"remap
+noremap J kJ
