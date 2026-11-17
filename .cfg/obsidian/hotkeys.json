@@ -146,15 +146,6 @@
       "key": "["
     }
   ],
-  "app:toggle-left-sidebar": [
-    {
-      "modifiers": [
-        "Alt",
-        "Shift"
-      ],
-      "key": "Q"
-    }
-  ],
   "editor:toggle-bold": [
     {
       "modifiers": [
@@ -834,6 +825,15 @@
         "Shift"
       ],
       "key": "C"
+    }
+  ],
+  "app:toggle-right-sidebar": [
+    {
+      "modifiers": [
+        "Alt",
+        "Shift"
+      ],
+      "key": "Q"
     }
   ]
 }
