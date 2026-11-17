@@ -2667,6 +2667,23 @@
       "collapsed": false,
       "cursorRegexStart": "$",
       "cursorRegexEnd": "^"
+    },
+    {
+      "name": "Remove word breaks from pdf",
+      "rules": [
+        {
+          "from": "([\\wа-яА-Я])- ([\\wа-яА-Я])",
+          "to": "$1$2",
+          "caseInsensitive": false,
+          "global": false,
+          "multiline": true,
+          "sticky": false,
+          "disabled": false
+        }
+      ],
+      "collapsed": false,
+      "cursorRegexStart": "$",
+      "cursorRegexEnd": "^"
     }
   ],
   "filterString": "",
