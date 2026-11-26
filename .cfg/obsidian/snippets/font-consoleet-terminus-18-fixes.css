@@ -31,3 +31,28 @@
   /* line-height: 120% */
   font-size: 120%
 }
+
+.cm-s-obsidian span.cm-inline-code {
+  vertical-align: bottom;
+}
+
+.cm-header.cm-header-4.cm-inline-code,
+.cm-header.cm-header-5.cm-inline-code {
+  /* font-size: var(--code-size) !important; */
+  /* font-size: 15px !important; */
+  font-family: var(--font-interface);
+}
+
+.HyperMD-header .cm-header-2.cm-inline-code {
+  font-size: 18px !important;
+}
+
+.quiet-outline code {
+  /* font-size: var(--font-text-size) !important; */
+  font-family: var(--font-interface);
+  font-weight: 400;
+}
+
+.HyperMD-header span.cm-inline-code {
+  font-family: var(--font-interface);
+}
