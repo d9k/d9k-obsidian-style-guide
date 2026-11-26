@@ -27,3 +27,12 @@
   background-color: #020c0c;
   /* background-color: #000402; */
 }
+
+.obsidian-sticky-heading.markdown-rendered h1, .obsidian-sticky-heading.markdown-rendered h2, .obsidian-sticky-heading.markdown-rendered h3, .obsidian-sticky-heading.markdown-rendered h4, .obsidian-sticky-heading.markdown-rendered h5, .obsidian-sticky-heading.markdown-rendered h6 {
+  font-size: inherit;
+  /* font-size: 1.2; */
+}
+
+.obsidian-sticky-heading {
+    border-bottom: 1px solid #441f64;
+}
