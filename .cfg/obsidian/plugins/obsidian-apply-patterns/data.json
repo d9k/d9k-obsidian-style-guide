@@ -2661,7 +2661,7 @@
       "cursorRegexEnd": "^"
     },
     {
-      "name": "remove spaces",
+      "name": "remove space duplications",
       "rules": [
         {
           "from": "[ ]{2,}",
@@ -2695,7 +2695,7 @@
       "cursorRegexEnd": "^"
     }
   ],
-  "filterString": "telegram",
+  "filterString": "space",
   "commandFilterString": "",
   "commands": [
     {
