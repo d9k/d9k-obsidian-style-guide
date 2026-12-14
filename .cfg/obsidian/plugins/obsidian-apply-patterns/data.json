@@ -2261,8 +2261,17 @@
       "name": "telegram / tg",
       "rules": [
         {
+          "from": "@([a-z_0-9]{5,})",
+          "to": "https://t.me/$1",
+          "caseInsensitive": false,
+          "global": true,
+          "multiline": false,
+          "sticky": false,
+          "disabled": false
+        },
+        {
           "from": "https://t.me/([^ ]*)",
-          "to": "[@$1](https://t.me/$1)",
+          "to": "[@$1 / tg](https://t.me/$1)",
           "caseInsensitive": false,
           "global": false,
           "multiline": false,
@@ -2270,7 +2279,7 @@
           "disabled": false
         }
       ],
-      "collapsed": true,
+      "collapsed": false,
       "cursorRegexStart": "$",
       "cursorRegexEnd": "^"
     },
@@ -2575,7 +2584,7 @@
       "cursorRegexEnd": "^"
     },
     {
-      "name": "telegram / tg / AI fix formatting",
+      "name": "telegram / tg / AI / PDF fix formatting",
       "rules": [
         {
           "from": "^([\\s]*)[·•]",
@@ -2658,8 +2667,8 @@
           "from": "[ ]{2,}",
           "to": " ",
           "caseInsensitive": false,
-          "global": false,
-          "multiline": true,
+          "global": true,
+          "multiline": false,
           "sticky": false,
           "disabled": false
         }
@@ -2686,7 +2695,7 @@
       "cursorRegexEnd": "^"
     }
   ],
-  "filterString": "",
+  "filterString": "telegram",
   "commandFilterString": "",
   "commands": [
     {
